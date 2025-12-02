@@ -1,7 +1,7 @@
 import math
 
 
-def area_of_circle(radius):
+def area_of_circle(radius:float):
     return math.pi * radius * radius
 
 

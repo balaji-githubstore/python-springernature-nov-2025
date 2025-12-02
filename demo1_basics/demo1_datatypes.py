@@ -1,7 +1,10 @@
+import time
 
 print("Hello Everyone")
-print("Welcome to the session")
 
+time.sleep(2)
+print("Welcome to the session")
+time.sleep(2)
 my_value = 45
 
 print(my_value)
@@ -93,3 +96,10 @@ print("the output is",radius)
 radius = 40
 result = 3.14 * radius * radius
 print("the output is",radius)
+
+
+colors = ["red", "green", "blue"]
+
+print(type(colors))
+
+# print("C:\Users\HI\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe")
